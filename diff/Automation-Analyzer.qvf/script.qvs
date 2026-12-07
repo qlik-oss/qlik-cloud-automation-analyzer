@@ -1858,7 +1858,7 @@ SET comp=;
 LET vTenants = 0;
 
 SET app_name			= 'Automation Analyzer';
-SET app_version			= '1.2.5';
+SET app_version			= '1.3.0';
 SET app_schema_version	= 'sv_1.0.0';
 LET comp 				= ComputerName(); 
 LET EngineVer 			= PurgeChar(EngineVersion(),Chr(39)); 

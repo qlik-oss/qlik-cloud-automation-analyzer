@@ -3,7 +3,7 @@
   "qThumbnail": {
     "qUrl": "/api/v1/apps/<appId>/media/files/automationsanalyzer.png"
   },
-  "description": "The Automation Analyzer provides analysis of automation run metadata across Qlik Cloud tenants, providing developers and administrators a holistic view of their Qlik Automate usage.\n\nAvailable at https://github.com/qlik-oss/qlik-cloud-automation-analyzer\n\n{v1.2.5}",
+  "description": "The Automation Analyzer provides analysis of automation run metadata across Qlik Cloud tenants, providing developers and administrators a holistic view of their Qlik Automate usage.\n\nAvailable at https://github.com/qlik-oss/qlik-cloud-automation-analyzer\n\n{v1.3.0}",
   "qUsage": "ANALYTICS",
   "published": false,
   "hassectionaccess": false
